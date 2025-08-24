@@ -2,16 +2,26 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
-First, run the development server:
+Follow these steps to set up and run the project:
 
+### 1. Install Dependencies
+```bash
+npm install
+```
+
+### 2. Initialize Database
+```bash
+npx prisma migrate dev --name init
+```
+
+### 3. Seed Database
+```bash
+npm run db:seed
+```
+
+### 4. Start Development Server
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
